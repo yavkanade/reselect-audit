@@ -1,0 +1,13 @@
+fold,item,model,old,new
+A,01,anchor,0.60,0.60
+A,01,blue,0.80,0.75
+A,01,green,0.25,0.35
+A,02,anchor,0.60,0.60
+A,02,blue,0.70,0.65
+A,02,green,0.40,0.45
+B,01,anchor,0.60,0.60
+B,01,blue,0.70,0.55
+B,01,green,0.35,0.85
+B,02,anchor,0.60,0.60
+B,02,blue,0.80,0.65
+B,02,green,0.50,0.95
