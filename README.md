@@ -74,6 +74,10 @@ total     = selection + scoring = new_new − old_old
 
 Here the split is **−4.34 pp** from selection and **−2.03 pp** from scoring. This is an accounting identity. The intervals use a paired Student t calculation over items, conditional on the selected policies. Shared training folds and correlated items can make these intervals too narrow. They omit uncertainty from fitting new policies or generating fresh responses.
 
+## Before you rerun selection
+
+For a changed answer key, [Benchmark Key Audit](https://github.com/yavkanade/benchmark-key-audit) separates label changes from reordered options. For a changed panel of human readers, [Panel Sensitivity](https://github.com/yavkanade/panel-sensitivity) checks which studies could affect the lead. For a fixed energy budget, [Evaluation Controls](https://github.com/yavkanade/eval-controls#energy-at-a-checkpoint) checks which checkpoints can be compared at the same measured spend.
+
 ## Development
 
 ~~~sh
